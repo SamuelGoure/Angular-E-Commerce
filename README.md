@@ -330,4 +330,4 @@ Open `http://localhost:6006/` in your browser.
 
 ---
 
-*Built with ❤️ by Yassine Afif*
+*Samuel Gouré*
